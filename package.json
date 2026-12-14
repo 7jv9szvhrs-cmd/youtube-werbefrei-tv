@@ -1,0 +1,11 @@
+{
+  "name": "youtube-werbefrei-tv",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Eigenständige, werbefreie YouTube-App für Samsung-Fernseher (Tizen).",
+  "scripts": {
+    "test": "node test/werbefilter.test.js && node test/service.test.js",
+    "build": "bash build.sh"
+  },
+  "license": "MIT"
+}

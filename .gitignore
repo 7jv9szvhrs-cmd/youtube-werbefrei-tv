@@ -1,0 +1,3 @@
+app/service/node_modules/
+app/service/.build/
+app/service/src/userScript.generated.js
